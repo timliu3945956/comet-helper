@@ -1,6 +1,6 @@
 # Comet Helper
 
-An Alexa skill that reads out live open-spot counts for UT Dallas parking garages (PS1, PS3, PS4) by level and permit color. It's a rebuild of my HackUTD Spring 2019 project, which placed 4th overall.
+An Alexa skill that reads out live open-spot counts for UT Dallas parking garages (PS1, PS3, PS4) by level and permit color. This is a rebuild of my HackUTD Spring 2019 project, which placed 4th overall.
 
 **Data source:** `https://services.utdallas.edu/transit/garages/_code.php`, the server-rendered tables behind UTD's [Available Spaces](https://services.utdallas.edu/transit/garages/) page. Each garage has a table with columns Level / Option / Available Spaces and a "Last Checked" time.
 
