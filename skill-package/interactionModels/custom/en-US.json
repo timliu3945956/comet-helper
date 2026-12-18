@@ -1,0 +1,70 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "comet helper",
+      "intents": [
+        {
+          "name": "GarageIntent",
+          "slots": [
+            { "name": "garage", "type": "GARAGE" },
+            { "name": "level", "type": "AMAZON.NUMBER" }
+          ],
+          "samples": [
+            "how many spots are in {garage}",
+            "how many spots are open in {garage}",
+            "how many spaces are left in {garage}",
+            "is {garage} full",
+            "check {garage}",
+            "how is {garage} looking",
+            "how many spots are on level {level} of {garage}",
+            "how many spots are on floor {level} of {garage}",
+            "what about level {level} in {garage}",
+            "how many spots are open",
+            "how full are the garages",
+            "check the garages"
+          ]
+        },
+        {
+          "name": "PermitIntent",
+          "slots": [
+            { "name": "permit", "type": "PERMIT" }
+          ],
+          "samples": [
+            "where can I park with a {permit} permit",
+            "where can I park with {permit}",
+            "where are the most {permit} spots",
+            "where should I park with a {permit} permit",
+            "find me a {permit} spot",
+            "how many {permit} spots are open",
+            "I have a {permit} permit",
+            "I have {permit}"
+          ]
+        },
+        { "name": "AMAZON.HelpIntent", "samples": [] },
+        { "name": "AMAZON.CancelIntent", "samples": [] },
+        { "name": "AMAZON.StopIntent", "samples": [] },
+        { "name": "AMAZON.NavigateHomeIntent", "samples": [] },
+        { "name": "AMAZON.FallbackIntent", "samples": [] }
+      ],
+      "types": [
+        {
+          "name": "GARAGE",
+          "values": [
+            { "id": "PS1", "name": { "value": "parking structure one", "synonyms": ["PS1", "p s one", "garage one", "structure one", "parking structure 1", "the first garage"] } },
+            { "id": "PS3", "name": { "value": "parking structure three", "synonyms": ["PS3", "p s three", "garage three", "structure three", "parking structure 3"] } },
+            { "id": "PS4", "name": { "value": "parking structure four", "synonyms": ["PS4", "p s four", "garage four", "structure four", "parking structure 4"] } }
+          ]
+        },
+        {
+          "name": "PERMIT",
+          "values": [
+            { "id": "gold", "name": { "value": "gold", "synonyms": ["gold permit", "yellow"] } },
+            { "id": "orange", "name": { "value": "orange", "synonyms": ["orange permit"] } },
+            { "id": "purple", "name": { "value": "purple", "synonyms": ["purple permit"] } },
+            { "id": "paybyspace", "name": { "value": "pay by space", "synonyms": ["metered", "meter", "visitor", "no permit", "pay to park", "paid parking"] } }
+          ]
+        }
+      ]
+    }
+  }
+}
